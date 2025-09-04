@@ -6,6 +6,20 @@
 
 ---
 
+## Watson's Warm Welcome!
+
+Hello!
+
+I just wanted to quickly add some human words to the frontend and readme :)
+
+So, inside of this code stack, specifically found at `src/app/components/assignment.js` holds the root of my assignment, the rest is tomfoolery.
+
+So I went with the download Types from polkadot-api route, created a promise instance of the wss: connection.
+
+After I connected properly, I had a shitshow with a previous integration, which made me restart my work. Initially, what I tried doing what constant try {} and catch blocks to await for the response, which was horribly inefficient. After getting some help from Adrian, I learned I could do `const ... = await ...`, which was just a junior issue for me.
+
+Through my development process, I mostly learned about proper mapping, and adding key value pairs into frontend. Additionally, learned an introductory of PAPI, but it has been a pain trying to identify which functions/methods are available, and then directly integrate it into the frontend.
+
 ## 🚀 THE ULTIMATE RETRO BLOCKCHAIN EXPERIENCE 🚀
 
 Welcome to the most EPIC validator dashboard ever created! This legendary application brings you authentic 90s web vibes while delivering cutting-edge Polkadot blockchain data. Prepare for popup chaos, snake games, cookie clicking madness, and some serious validator analytics!
